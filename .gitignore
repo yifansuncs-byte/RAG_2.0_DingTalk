@@ -1,0 +1,51 @@
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# RAG数据文件（本地数据库和MD5记录）
+Chroma_db/
+Chroma_db_ollama/
+md5.txt
+md5_ollama.txt
+chat_history/
+runtime/
+
+# 数据文件
+data/
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# Streamlit缓存
+.streamlit/
+
+# 调试脚本
+check_*.py
+analyze_problem.py
+fix_problem.py

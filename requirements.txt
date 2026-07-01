@@ -1,0 +1,35 @@
+﻿# RAG知识库系统依赖
+# 推荐使用清华源安装
+# pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 核心LLM和RAG框架
+langchain-core>=0.3.0
+langchain-chroma>=0.2.0
+langchain-openai>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-community>=0.3.0
+chromadb>=0.6.0
+
+# 向量模型
+dashscope>=1.20.0
+
+# Ollama本地模型支持
+ollama>=0.3.0
+
+# Web框架和API
+streamlit>=1.40.0
+flask>=3.1.0
+fastapi>=0.115.0
+uvicorn>=0.34.0
+
+# 工具库
+python-dotenv>=1.1.0
+requests>=2.32.0
+pydantic>=2.0.0
+python-multipart>=0.0.7
+chardet>=5.2.0
+
+# 数据处理
+typing-extensions>=4.9.0
+numpy>=1.26.0
+pandas>=2.1.0
